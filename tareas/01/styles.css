@@ -1,0 +1,69 @@
+body {
+  font-family: Georgia, serif;
+  margin: 2;
+  background-color: darkolivegreen;
+  color: black;
+}
+
+p {
+  text-align: justify;
+}
+
+.jp-text {
+  font-family:
+    'Hiragino Kaku Gothic ProN',
+    'Yu Gothic',
+    'Meiryo',
+    'Noto Sans JP',
+    sans-serif;
+}
+
+/* HEADER */
+
+.header {
+  text-align: center;
+  padding: 1rem;
+}
+
+.title {
+  font-size: 3rem;
+}
+
+img {
+  border-radius: 50%;
+  width: 50%;
+}
+
+.img-desc {
+  text-align: inherit;
+}
+
+/* MAIN */
+
+.main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.subtitle {
+  text-align: center;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+/* FOOTER */
+
+.footer {
+  text-align: right;
+  padding: 1rem;
+  font-style: italic;
+  opacity: 0.6;
+}
+
+/* Fuente: https://www.w3schools.com/howto/howto_css_dividers.asp */
+hr.divider {
+  border-top: 3px solid black;
+}
