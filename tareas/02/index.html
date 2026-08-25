@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>オロ・Oro</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="header">
+    <h1 class="title"><span class="jp-text">オロ</span></h1>
+
+    <img src="https://static.wikia.nocookie.net/streetfighter/images/e/e8/OroSFIII2nd.jpg/revision/latest?cb=20080515025910" alt="Oro en Street Fighter III: 2nd Impact. Fuente: Street Fighter Fandom Wiki">
+
+    <p class="img-desc">Oro en <i>Street Fighter III: 2nd Impact.</i> Fuente: <a href="https://streetfighter.fandom.com/wiki/Oro">Street Fighter Fandom Wiki</a></p>
+  </header>
+
+  <main class="main">
+    <section>
+      <hr class="divider">
+      <h2 class="subtitle"><span class="jp-text">オロとは？・</span>¿Quién es Oro?</h2>
+
+      <p>
+        Oro es un personaje de la franquicia <i>Street Fighter</i>. Apareció por primera vez en <i>Street Fighter III</i>.
+      </p>
+
+      <p>
+        Oro es uno de los personajes más raros de todo <i>Street Fighter</i>, tanto en apariencia como personalidad.
+        Aún así, Oro es, canónicamente, uno de los personajes más fuertes de todo el universo de <i>Street Fighter</i>.
+        Es uno de los pocos que es capaz de hacerle frente a Akuma o Gen, y es el único personaje más sabio que Dhalsim.
+        Tanto es así, que Oro pelea con una sola mano con tal de darle una oportunidad a sus oponentes.
+        Para esto, a menudo deja su brazo izquierdo dentro de su gi, pero también suele pelear con su tortuga mascota en una mano.
+      </p>
+
+      <p>
+        Si bien es cierto que Oro nunca ha sido un personaje particularmente popular, las pocas personas a las que les gusta el personaje suelen tenerlo como su personaje favorito.
+      </p>
+
+      <!--Un botón que muestre u oculte información adicional.-->
+      <div id="show-more"></div>
+    </section>
+
+    <section>
+      <hr class="divider">
+      <h2 class="subtitle"><span class="jp-text">オロが現れるゲーム・</span>Juegos en los que aparece Oro</h2>
+
+      <!--Un carrusel o galería de imágenes.-->
+      <div id="carousel"></div>
+
+      <p>La siguiente lista corresponde a las entregas de Street Fighter en las que aparece Oro, en orden de salida.</p>
+      <ul>
+        <li>Street Fighter III</li>
+        <li>Street Fighter III: 2nd Impact</li>
+        <li>Street Fighter III: 3rd Strike</li>
+        <li>Street Fighter V</li>
+      </ul>
+
+      <!--Un acordeón para organizar información.-->
+      <div class="accordion" id="other-games">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#other-games-content">
+                Otro juegos
+              </button>
+          </h2>
+
+          <div id="other-games-content" class="accordion-collapse collapse">
+            <div class="accordion-body">
+
+              <p>Además de los juegos anteriores, Oro aparece también en los siguientes juegos:</p>
+              <ul>
+                <li><b><i>TEPPEN.</i></b> Juego de cartas desarrollado por Capcom. Hay siete cartas de Oro en el juego.</li>
+                <li><b><i>SNK vs. Capcom: Card Fighters Clash.</i></b> Juego de cartas desarrollado por SNK. Oro tiene dos cartas en el juego.</li>
+                <li><b><i>Street Fighter 6.</i></b> Sexta entrega de Street Fighter. Oro aparece en una ilustración del modo historia de Akuma.</li>
+                <li><b><i>Street Fighter 30th Anniversary Collection.</i></b> Recopilación de doce juegos clásicos de Street Fighter. Oro aparece en los perfiles de personaje.</li>
+              </ul>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section>
+      <hr class="divider">
+      <h2 class="subtitle"><span class="jp-text">豆知識・</span>Trivia</h2>
+      <!--Otros elementos interactivos propuestos por la persona estudiante.-->
+      <div id="trivia"></div>
+    </section>
+
+    <section>
+      <hr class="divider">
+      <!--Un formulario con validación de los campos.-->
+      <div id="form"></div>
+    </section>
+  </main>
+
+  <!--Un modal con información complementaria.-->
+  <div id="modal"></div>
+
+  <footer class="footer">
+    Elaborado el 24 de agosto de 2026 por Jeremy Rojas (B96804)
+  </footer>
+
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

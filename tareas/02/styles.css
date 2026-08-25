@@ -1,0 +1,207 @@
+body {
+  font-family: Georgia, serif;
+  margin: 2;
+  background-color: darkolivegreen;
+  color: black;
+}
+
+p {
+  text-align: justify;
+}
+
+.jp-text {
+  font-family:
+    'Hiragino Kaku Gothic ProN',
+    'Yu Gothic',
+    'Meiryo',
+    'Noto Sans JP',
+    sans-serif;
+}
+
+/* HEADER */
+
+.header {
+  text-align: center;
+  padding: 1rem;
+}
+
+.title {
+  font-size: 3rem;
+}
+
+img {
+  border-radius: 50%;
+  width: 50%;
+}
+
+.img-desc {
+  text-align: inherit;
+}
+
+/* MAIN */
+
+.main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.subtitle {
+  text-align: center;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+#show-more {
+  text-align: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+#oro-carousel {
+  max-width: 800px;
+  margin: 2rem auto;
+  background-color: olive;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#oro-carousel img {
+  height: 500px;
+  object-fit: contain;
+  border-radius: 0%;
+}
+
+#oro-carousel .carousel-caption-below {
+  color: black;
+  text-align: center;
+}
+
+#trivia {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  text-align: center;
+  background-color: mintcream;
+  border-radius: 12px;
+}
+
+#trivia button {
+  padding: 0.6rem 1.2rem;
+  background-color: darkolivegreen;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#trivia p {
+  margin: 1.5rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid #999;
+  text-align: center;
+  font-style: italic;
+}
+
+#form {
+  text-align: center;
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: olive;
+  border-radius: 12px;
+}
+
+.form-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-line > p {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.form-line input[type="text"],
+.form-line input[type="email"],
+.form-line input[type="number"],
+.form-line select,
+.form-line textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #555;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.form-line input[type="radio"] {
+  margin-right: 0.4rem;
+}
+
+.form-line label {
+  margin-right: 1rem;
+}
+
+.form-error {
+  color: darkred;
+  margin-top: 0.4rem;
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+#form button[type="submit"] {
+  display: block;
+  margin: 1rem auto 0;
+  padding: 0.6rem 1.5rem;
+  background-color: darkolivegreen;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#form button[type="submit"]:hover {
+  background-color: #3f5221;
+}
+
+#modal {
+  text-align: center;
+}
+
+#oro-modal .modal-content {
+  background-color: mintcream;
+  color: #222;
+  border: 3px solid darkolivegreen;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+#oro-modal .modal-content p {
+  margin-bottom: 1.25rem;
+}
+
+#oro-modal .modal-content button {
+  align-self: center;
+}
+
+/* FOOTER */
+
+.footer {
+  text-align: right;
+  padding: 1rem;
+  font-style: italic;
+  opacity: 0.6;
+}
+
+/* Fuente: https://www.w3schools.com/howto/howto_css_dividers.asp */
+hr.divider {
+  border-top: 3px solid black;
+}
